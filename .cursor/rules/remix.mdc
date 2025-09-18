@@ -1,0 +1,15 @@
+---
+description: Understand codebase design decisions by looking at prior prompts that led to this version.
+alwaysApply: true
+---
+
+# Remix Context
+
+Use these files as project context:
+- @prompts.json — prior conversation(s) for this version.
+- If multiple prompt files exist (e.g., `prompts-1.json`, `prompts-2.json`), treat the most recent as most authoritative. Cite filenames when referencing.
+
+**Instructions**
+1) Read the prompt file(s) before answering.
+2) Ground answers in both the prompt history and the current workspace code.
+3) If something’s unclear, ask which file/section to check.
